@@ -84,7 +84,7 @@ interface ITower {
 
 1. Clone the Repository
 ```markdown
-git clone https://github.com/your-username/cell-tower-dashboard.git
+git clone https://github.com/Ahmed-AbdElMoneam/cell-tower-dashboard.git
 cd cell-tower-dashboard
 ```
 2. Install Dependencies
