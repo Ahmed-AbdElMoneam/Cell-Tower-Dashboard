@@ -95,7 +95,8 @@ npm install
 ```markdown
 npm run dev
 ```
-Then open: http://localhost:5173(http://localhost:5173)
+Then open: [http://localhost:5173](http://localhost:5173)
+
 4. Build for Production
 ```markdown
 npm run build
