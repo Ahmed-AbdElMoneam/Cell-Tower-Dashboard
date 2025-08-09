@@ -1,0 +1,78 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.header-wrapper {
+  padding: 20px;
+  border-radius: $border-radius;
+  background-image: url("../assets/tower.jpg");
+  background-color: black;
+  background-size: cover;
+  background-position: top;
+  color: $white;
+  box-shadow: $box-shadow;
+
+  .header-logo {
+    width: 140px;
+  }
+
+  h1 {
+    margin-top: $space-lg * 2;
+  }
+
+  .header-sections-wrapper {
+    @include flex-start;
+
+    gap: $space-md;
+
+    section {
+      width: 100%;
+      padding: $space-md;
+      // Summary cards styling
+      background: rgba(255, 255, 255, 0.26);
+      border-radius: 16px;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(12.6px);
+      -webkit-backdrop-filter: blur(12.6px);
+
+      .section-details {
+        @include flex-space-between;
+
+        margin-top: $space-md;
+
+        .section-value {
+          font-size: 32px;
+          line-height: 22px;
+          font-weight: bold;
+        }
+      }
+
+      .icon-wrapper {
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        padding: 5px;
+      }
+
+      .total-towers {
+        background-color: #1174e61a;
+        svg {
+          color: #1174e6;
+        }
+      }
+
+      .active-towers {
+        background-color: #23969a1a;
+        svg {
+          color: $primary;
+        }
+      }
+
+      .average-signal {
+        background-color: #976cf41a;
+        svg {
+          color: $secondary;
+        }
+      }
+    }
+  }
+}

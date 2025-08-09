@@ -1,0 +1,61 @@
+@use "variables" as *;
+
+@font-face {
+  font-family: "Ericsson Hilda";
+  src: url("../assets/fonts/EricssonHilda-Bold.woff2") format("woff2"),
+    url("../assets/fonts/EricssonHilda-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ericsson Hilda";
+  src: url("../assets/fonts/EricssonHilda-ExtraLight.woff2") format("woff2"),
+    url("../assets/fonts/EricssonHilda-ExtraLight.woff") format("woff");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ericsson Hilda";
+  src: url("../assets/fonts/EricssonHilda-ExtraBold.woff2") format("woff2"),
+    url("../assets/fonts/EricssonHilda-ExtraBold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ericsson Hilda";
+  src: url("../assets/fonts/EricssonHilda-Medium.woff2") format("woff2"),
+    url("../assets/fonts/EricssonHilda-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ericsson Hilda";
+  src: url("../assets/fonts/EricssonHilda-Light.woff2") format("woff2"),
+    url("../assets/fonts/EricssonHilda-Light.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ericsson Hilda";
+  src: url("../assets/fonts/EricssonHilda-Regular.woff2") format("woff2"),
+    url("../assets/fonts/EricssonHilda-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  background-color: $background;
+  font-family: "Ericsson Hilda";
+  margin: 10px;
+}

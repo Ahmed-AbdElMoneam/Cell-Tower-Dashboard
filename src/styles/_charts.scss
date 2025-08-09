@@ -1,0 +1,26 @@
+@use "variables" as *;
+
+.charts-section {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  margin-top: $space-lg;
+  gap: $space-lg * 0.5;
+
+  section {
+    background-color: $white;
+    padding: $cards-padding;
+    border-radius: 16px;
+    box-shadow: $box-shadow;
+
+    .chart-caption {
+      text-align: center;
+      margin-bottom: $space-md;
+      font-size: 12px;
+      font-style: italic;
+    }
+
+    .pie-chart-caption {
+      margin-bottom: 78px;
+    }
+  }
+}

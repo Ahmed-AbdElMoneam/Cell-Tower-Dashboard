@@ -1,0 +1,34 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+@include respond-to(lg) {
+  .main-section {
+    .data-section {
+      grid-template-columns: 1fr;
+      gap: $space-lg;
+    }
+    .charts-section {
+      grid-template-columns: 1fr;
+      gap: $space-lg;
+
+      section {
+        .chart-caption {
+          margin-bottom: $space-md;
+        }
+      }
+    }
+  }
+}
+
+@include respond-to(md) {
+  .header-wrapper {
+    .header-sections-wrapper {
+      flex-direction: column;
+      align-items: stretch;
+
+      section {
+        width: unset;
+      }
+    }
+  }
+}

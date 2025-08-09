@@ -1,0 +1,14 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.footer-section {
+  text-align: center;
+  padding: $space-md * 2;
+  border-radius: $border-radius;
+  background-image: url("../assets/tower.jpg");
+  background-color: black;
+  background-size: cover;
+  background-position: bottom;
+  color: $white;
+  box-shadow: $box-shadow;
+}

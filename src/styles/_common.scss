@@ -1,0 +1,17 @@
+@use "variables" as *;
+
+.main-section {
+  margin-bottom: $space-lg;
+
+  // Cards title styling
+  h3 {
+    display: flex;
+    gap: $space-sm;
+
+    svg {
+      width: 21px;
+      height: 22px;
+      color: $icon-color;
+    }
+  }
+}
